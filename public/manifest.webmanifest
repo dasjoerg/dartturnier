@@ -1,0 +1,13 @@
+{
+  "name": "Dart Tournament Manager",
+  "short_name": "Dart Turnier",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "description": "Dart-Turniere einfach organisieren und verwalten.",
+  "icons": [
+    { "src": "/dart-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
